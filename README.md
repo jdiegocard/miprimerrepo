@@ -3,4 +3,4 @@
 
 miprimerrepo
 
-mi primera contribucn local para git hub
+mi primera contribución local para git hub
